@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Bella Unhas</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="img/logo.png">
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <img src="img/logo.png" alt="Logo Studio Bella Unhas" class="logo">
+      <h1>Studio Bella Unhas</h1>
+    </div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <div class="hero-content">
+      <h2>Unhas perfeitas, criadas com amor 💖</h2>
+      <p>Cuide da sua beleza com um toque de elegância.  
+      Especialista em manicure, pedicure, alongamento e nail art.</p>
+      <button class="btn" onclick="scrollToSection('contato')">Agendar horário</button>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre o Studio</h2>
+    <p>O Studio Bella Unhas nasceu da paixão por cuidar da beleza e autoestima feminina.  
+      Trabalhamos com produtos de alta qualidade, ambiente acolhedor e profissionais experientes.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="servicos-grid">
+      <div class="card">
+        <h3>💅 Manicure & Pedicure</h3>
+        <p>Tratamento completo para mãos e pés, com esmaltação impecável.</p>
+      </div>
+      <div class="card">
+        <h3>✨ Unhas em Gel e Fibra</h3>
+        <p>Durabilidade, brilho e beleza para qualquer ocasião.</p>
+      </div>
+      <div class="card">
+        <h3>🎨 Nail Art Personalizada</h3>
+        <p>Criações únicas e exclusivas que combinam com seu estilo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <h2>Galeria</h2>
+    <div class="galeria-grid">
+      <img src="img\unha1.jpg" alt="Unhas 1" onclick="openModal(this)">
+      <img src="img\unha2.jpg" alt="Unhas 2" onclick="openModal(this)">
+      <img src="img\unha3.jpg" alt="Unhas 3" onclick="openModal(this)">
+      <img src="img\fundo.jpg" alt="Unhas 4" onclick="openModal(this)">
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>📍 Rua-Bairro-Cidade-Estado-Pais</p>
+    <p>📞 <a href="https://wa.me/554891432860" target="_blank">(48) 99143-2860</a></p>
+    <p>📸 <a href="#">Instagram:@studio.bellaunhas</a></p>
+    <p>CRIADO POR WILLIAM ALVES</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Studio Bella Unhas • Feito com 💅 e amor</p>
+  </footer>
+
+  <div id="modal" class="modal" onclick="closeModal()">
+    <img id="modalImg" alt="">
+  </div>
+
+  <a href="https://wa.me/5548991432860" class="whatsapp" target="_blank" title="Fale pelo WhatsApp">📞</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
